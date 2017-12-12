@@ -22,13 +22,13 @@ Nelonen olisi: "Näyttävä toteutus joka skaalautuu hyvin eri alustoille. Toteu
 
 - "Näyttävä toteutus joka skaalautuu hyvin eri alustoille." Näyttävä, en tiedä riippuu katsojasta. Skaalautuu hyvin, kyllä mielestäni.
 
-- "Toteutus sisältää staattisen visualisoinnin lisäksi myös animaatiota ja käyttöliittymääkin on mietitty." Sivustoa on animoitu aika paljon. Käyttöliittymää ainakin yritin miettiä.
+- "Toteutus sisältää staattisen visualisoinnin lisäksi myös animaatiota ja käyttöliittymääkin on mietitty." _Sivustoa on animoitu aika paljon. Käyttöliittymää ainakin yritin miettiä._
 
-- "Hyvä selaintuki." Pitäisi olla.
+- "Hyvä selaintuki." _Pitäisi olla._
 
-- "Opiskelija on käyttänyt CSS-esiprosessoria." En valitettavasti ole. Vain testannut ja todennut sen hankalaksi :)
+- "Opiskelija on käyttänyt CSS-esiprosessoria." _En valitettavasti ole. Vain testannut ja todennut sen hankalaksi :)_
 
-- "Raportoinnissa opiskelija osaa vertailla ja perustella valintojansa." Kyllä, olen perustellut ja vertaillut teknologiavalintoja.
+- "Raportoinnissa opiskelija osaa vertailla ja perustella valintojansa." _Kyllä, olen perustellut ja vertaillut teknologiavalintoja._
 
 Olisiko arvosana siis kolme kun ei ole esiprosessoria käytetty?
 
