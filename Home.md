@@ -20,7 +20,7 @@ Harjoitustyö oli ihan mukava tehdä. Opin hyödyntämään bootstrapin valmiita
 
 Nelonen olisi: "Näyttävä toteutus joka skaalautuu hyvin eri alustoille. Toteutus sisältää staattisen visualisoinnin lisäksi myös animaatiota ja käyttöliittymääkin on mietitty. Hyvä selaintuki. Opiskelija on käyttänyt CSS-esiprosessoria. Raportoinnissa opiskelija osaa vertailla ja perustella valintojansa."
 
-- "Näyttävä toteutus joka skaalautuu hyvin eri alustoille." Näyttävä, en tiedä riippuu katsojasta. Skaalautuu hyvin, kyllä mielestäni.
+- "Näyttävä toteutus joka skaalautuu hyvin eri alustoille." _Näyttävä, en tiedä riippuu katsojasta. Skaalautuu hyvin, kyllä mielestäni._
 
 - "Toteutus sisältää staattisen visualisoinnin lisäksi myös animaatiota ja käyttöliittymääkin on mietitty." _Sivustoa on animoitu aika paljon. Käyttöliittymää ainakin yritin miettiä._
 
