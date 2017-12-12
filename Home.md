@@ -11,3 +11,23 @@ Työhön valitsin teknologioiksi perus html:n ja css:n lisäksi bootstrap-framew
 Alussa mietin, että minkälaisen sivuston tekisin. Meinasin käyttää harjoitustyöhön aiemmin tekemääni portfoliosivua, mutta se pilaisi githubin käytön, koska olen tehnyt sen vain kotona ilman mitään versionhallintoja. Lisäksi se ei ehkä olisi tarpeeksi laaja tähän työhön. Enpä nyt tiedä tuliko tästäkään sen laajempi, mutta onpahan paljon erillisiä sivuja... Hyvä puoli kotisivujeni parantelussa vain olisi ollut se, että se olisi ollut kiinnostavaa kun sivu tulisi oikeaan käyttöön. Mikään ei ole vastenmielisempää kuin turhan työn tekeminen. Noh, päätin kuitenkin tehdä kokonaan uuden sivuston. Pistänpä tähän jokatapauksessa linkin kotisivuilleni jos opettaja haluaa kurkata niitä (ja naureskella, että niillä olisin saanut paremman arvosanan  👍) http://ottosavolainen.com
 
 Aluksi kun lähdin sivustoa tekemään, ei minulla ollut aavistustakaan siitä, mitä olen tekemässä. Tyypilliseen tapaani aloin vain roiskimaan elementtäjä sivulle ja siitä pikkuhiljaa muodostui nykyisenlainen. Jossain vaiheessa keksin avaruussivuidean sillä harrastan tähtitedettä, joten aihe on sitä kautta tuttu. Päädyin siis tuollaiseen "wiki" sivustoon, josta käyttäjä voisi löytää tietoa yleisimpiin käsitteisiin.
+
+Aikaa työhön kului kokonaisuudessaan noin 35 tuntia josta osa ajasta epäilemättä kului suunnitteluun. Ohjelmointiin meni ~30 tuntia. Raporttiin noin tunti.
+
+Harjoitustyö oli ihan mukava tehdä. Opin hyödyntämään bootstrapin valmiita luokkia paremmin ja laajemmin kuin ennen. Vähän harmittaa, etten käyttänyt mitään esiprosessoria, mutta se tuntui niin tökeröltä aluksi joten päätin mennä css:llä. Aion kyllä jatkossa tutustua sellaisen käyttöön enemmän. Vaikutti nimittäin erittäin mielenkiintoiselta.
+
+**Arvosana**
+
+Nelonen olisi: "Näyttävä toteutus joka skaalautuu hyvin eri alustoille. Toteutus sisältää staattisen visualisoinnin lisäksi myös animaatiota ja käyttöliittymääkin on mietitty. Hyvä selaintuki. Opiskelija on käyttänyt CSS-esiprosessoria. Raportoinnissa opiskelija osaa vertailla ja perustella valintojansa."
+
+- "Näyttävä toteutus joka skaalautuu hyvin eri alustoille." Näyttävä, en tiedä riippuu katsojasta. Skaalautuu hyvin, kyllä mielestäni.
+
+- "Toteutus sisältää staattisen visualisoinnin lisäksi myös animaatiota ja käyttöliittymääkin on mietitty." Sivustoa on animoitu aika paljon. Käyttöliittymää ainakin yritin miettiä.
+
+- "Hyvä selaintuki." Pitäisi olla.
+
+- "Opiskelija on käyttänyt CSS-esiprosessoria." En valitettavasti ole. Vain testannut ja todennut sen hankalaksi :)
+
+- "Raportoinnissa opiskelija osaa vertailla ja perustella valintojansa." Kyllä, olen perustellut ja vertaillut teknologia valintoja.
+
+Olisiko arvosana siis kolme kun ei ole esiprosessoria käytetty?
