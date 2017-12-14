@@ -20,6 +20,7 @@ Tähän vielä luettelota itsetehdyistä jutuista:
 * Kaikkia bootstrapin valmiita elementtejä (painikkeet jne.) on muokattu
 * Jquery-ohjelma joka piilottaa ja näyttää etusivun sisältöjä klikattaessa välilehtiä
 * Jquery-ohjelma joka menee haluttuun kohtaan wikissä klikattaessa kirjainpainiketta
+* Ylipäänsä sivuston rakenne eli layout on omaa suunnittelua, ei siis perustu mihinkään valmiiseen teemaan.
 
 Aikaa työhön kului kokonaisuudessaan noin 35 tuntia josta osa ajasta epäilemättä kului suunnitteluun. Ohjelmointiin meni ~30 tuntia. Raporttiin noin tunti.
 
