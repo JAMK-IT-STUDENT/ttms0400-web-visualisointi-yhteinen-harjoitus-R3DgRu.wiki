@@ -12,6 +12,15 @@ Alussa mietin, että minkälaisen sivuston tekisin. Meinasin käyttää harjoitu
 
 Aluksi kun lähdin sivustoa tekemään, ei minulla ollut aavistustakaan siitä, mitä olen tekemässä. Tyypilliseen tapaani aloin vain roiskimaan elementtäjä sivulle ja siitä pikkuhiljaa muodostui nykyisenlainen. Jossain vaiheessa keksin avaruussivuidean sillä harrastan tähtitedettä, joten aihe on sitä kautta tuttu. Päädyin siis tuollaiseen "wiki" sivustoon, josta käyttäjä voisi löytää tietoa yleisimpiin käsitteisiin.
 
+Tähän vielä luettelota itsetehdyistä jutuista:
+* Aloitussivun animoitu gradientti
+* Aloitussivun logo/kuva
+* Kaikki hover-efektit
+* Kaikki värit on itse vaihdettu omiin
+* Kaikkia bootstrapin valmiita elementtejä (painikkeet jne.) on muokattu
+* Jquery-ohjelma joka piilottaa ja näyttää etusivun sisältöjä klikattaessa välilehtiä
+* Jquery-ohjelma joka menee haluttuun kohtaan wikissä klikattaessa kirjainpainiketta
+
 Aikaa työhön kului kokonaisuudessaan noin 35 tuntia josta osa ajasta epäilemättä kului suunnitteluun. Ohjelmointiin meni ~30 tuntia. Raporttiin noin tunti.
 
 Harjoitustyö oli ihan mukava tehdä. Opin hyödyntämään bootstrapin valmiita luokkia paremmin ja laajemmin kuin ennen. Vähän harmittaa, etten käyttänyt mitään esiprosessoria, mutta se tuntui niin tökeröltä aluksi joten päätin mennä css:llä. Aion kyllä jatkossa tutustua sellaisen käyttöön enemmän. Vaikutti nimittäin erittäin mielenkiintoiselta.
